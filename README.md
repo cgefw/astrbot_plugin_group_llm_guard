@@ -69,3 +69,7 @@ https://github.com/cgefw/astrbot_plugin_group_llm_guard
 - 只拦截经过 AstrBot LLM 流程的请求，即普通聊天和 `event.request_llm`。其他插件直接调用 `context.llm_generate()` 或提供商接口时不经过这些钩子，不会被拦截。
 - “是否为指令”按整条消息判断：如果一条消息同时触发了指令和其他插件的非指令处理器，后者发起的 LLM 请求也会被当作指令请求。
 - 如果 AstrBot 因为其他原因本来就不会回复这条消息（例如只 @ 了机器人而没有内容、关闭了 AI 能力，或设置了 LLM 唤醒前缀而消息没带），`blocked_reply` 仍可能发送。
+
+## 许可证
+
+[MIT + No Claude (MITNC-1.0)](LICENSE)
